@@ -1,0 +1,15 @@
+{
+  "name": "mini-backend",
+  "version": "1.0.0",
+  "description": "A1 Task API extended with Postgres storage (BE-04)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.4.1"
+  }
+}
